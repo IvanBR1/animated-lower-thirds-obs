@@ -20,8 +20,10 @@ This project is based on [Lower thirds in HTML/CSS](https://obsproject.com/forum
 
 ## Installation
 1. From the project directory, run `npm start` with Node.js 22.5 or newer.
-2. In OBS, use `http://127.0.0.1:3013/panel/` as the custom browser dock.
-3. Add a browser source with `http://127.0.0.1:3013/visualizador/`. Use the same host and port for the dock and the source.
+2. In OBS, use `http://localhost:3013/panel/` as the custom browser dock.
+3. Add a browser source with `http://localhost:3013/visualizador/`. If the default port is busy, the server uses the next available port and prints both URLs. Use the same host and port for the dock and the source.
+
+Before switching from `127.0.0.1` to `localhost`, export your settings from the old dock and import them at the new address. Browser storage is separate for each host and port.
 4. For keyboard shortcuts, load `lower thirds/lower-thirds_hotkeys.lua` from OBS Scripts.
 
 If you previously used local HTML files, export your settings from the old panel before switching to the HTTP URLs, then import them in the new panel. Browser storage belongs to the old origin.

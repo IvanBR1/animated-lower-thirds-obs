@@ -65,10 +65,18 @@ function createServer() {
 }
 
 if (require.main === module) {
-  createServer().listen(PORT, '127.0.0.1', () => {
-    console.log(`Panel: http://127.0.0.1:${PORT}/panel/`);
-    console.log(`Visualizador OBS: http://127.0.0.1:${PORT}/visualizador/`);
+  const server = createServer();
+  let port = PORT;
+  server.on('error', (error) => {
+    if (error.code !== 'EADDRINUSE' || port >= 65535) throw error;
+    server.listen(++port, 'localhost');
   });
+  server.on('listening', () => {
+    const { port: boundPort } = server.address();
+    console.log(`Panel: http://localhost:${boundPort}/panel/`);
+    console.log(`Visualizador OBS: http://localhost:${boundPort}/visualizador/`);
+  });
+  server.listen(port, 'localhost');
 }
 
 module.exports = { PUBLIC_ROOT, createServer, resolvePublicPath };
