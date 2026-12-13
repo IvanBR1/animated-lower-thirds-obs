@@ -11,7 +11,9 @@ This project is based on [Lower thirds in HTML/CSS](https://obsproject.com/forum
 
 ### Features
 - Include dynamic content to streaming app with browser support (like OBS)
-- 4 differents Lower Thirds at same time
+- Start with four lower thirds. Use **+** below the list to add more, or the trash icon to remove one with its saved slots. At least one remains.
+- Drag a header to reorder. Badges and default logo numbers follow the visible order. Settings, slots and existing Lua shortcuts stay with the original section. The Lua script provides four shortcut banks.
+- Export includes the section list and order. Older backups without a list restore the original four sections.
 - 10 slots for each Lower Third (Same configuration but with different title, description and logo)
 - 3 predefined styles
 - Highly customizable (colors, fonts, timing, automation, ...)

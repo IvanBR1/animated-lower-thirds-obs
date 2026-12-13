@@ -189,10 +189,7 @@ body.browser-source.lower-thirds{
   overflow: hidden;
   transition: max-height 0.2s ease-out;
 }
-#alt-1-config-content > .accordion > i.fas,
-#alt-2-config-content > .accordion > i.fas,
-#alt-3-config-content > .accordion > i.fas,
-#alt-4-config-content > .accordion > i.fas {
+.sortees > div > .accordion > i.fas {
     height: 10px;
     overflow: hidden;
 }
@@ -254,10 +251,8 @@ body.browser-source.lower-thirds{
 
 /*********************/
 
-#alt-1-config-content,
-#alt-2-config-content,
-#alt-3-config-content,
-#alt-4-config-content {
+.sortees > div {
+  position: relative;
   box-shadow: inset 0px 0px 5px 0px rgb(0 0 0 / 20%);
   border: var(--obs-panel-border);
   padding: 5px;
@@ -266,18 +261,12 @@ body.browser-source.lower-thirds{
   transition: background 0.5s;
 }
 
-#alt-1-config-content.active,
-#alt-2-config-content.active,
-#alt-3-config-content.active,
-#alt-4-config-content.active {
+.sortees > div.active {
   box-shadow: 0px 0px 2px 0px rgb(222, 240, 255),
               0px 0px 12px 0px rgb(0,149,255);
   border-radius: 3px;
 }
-#alt-1-config-content.inactive,
-#alt-2-config-content.inactive,
-#alt-3-config-content.inactive,
-#alt-4-config-content.inactive {
+.sortees > div.inactive {
   box-shadow: 0px 0px 2px 0px rgb(255,231,231),
               0px 0px 12px 0px rgb(255,13,13);
   border-radius: 3px;
@@ -336,10 +325,8 @@ body.browser-source.lower-thirds{
   50% { background-color: #666; border: 1px solid #666; }
 }
 
-#alt-1-name-color, #alt-1-info-color,
-#alt-2-name-color, #alt-2-info-color,
-#alt-3-name-color, #alt-3-info-color,
-#alt-4-name-color, #alt-4-info-color {
+[id^="alt-"][id$="-name-color"],
+[id^="alt-"][id$="-info-color"] {
   width: 45px;
   height: 15px;
   border: none;
@@ -352,10 +339,8 @@ body.browser-source.lower-thirds{
   text-align: center;
   margin: 4px;
 }
-#alt-1-name-color.jscolor-active, #alt-1-info-color.jscolor-active,
-#alt-2-name-color.jscolor-active, #alt-2-info-color.jscolor-active,
-#alt-3-name-color.jscolor-active, #alt-3-info-color.jscolor-active,
-#alt-4-name-color.jscolor-active, #alt-4-info-color.jscolor-active {
+[id^="alt-"][id$="-name-color"].jscolor-active,
+[id^="alt-"][id$="-info-color"].jscolor-active {
   cursor: text;
 }
 .tool-tittle.disabled {
@@ -366,10 +351,10 @@ body.browser-source.lower-thirds{
   pointer-events: none;
 }
 
-#alt-1-style-color-1, #alt-1-style-color-2, #alt-1-style-color-3, #alt-1-style-color-4,
-#alt-2-style-color-1, #alt-2-style-color-2, #alt-2-style-color-3, #alt-2-style-color-4,
-#alt-3-style-color-1, #alt-3-style-color-2, #alt-3-style-color-3, #alt-3-style-color-4,
-#alt-4-style-color-1, #alt-4-style-color-2, #alt-4-style-color-3, #alt-4-style-color-4 {
+[id^="alt-"][id$="-style-color-1"],
+[id^="alt-"][id$="-style-color-2"],
+[id^="alt-"][id$="-style-color-3"],
+[id^="alt-"][id$="-style-color-4"] {
   width: 45px;
   height: 15px;
   border: none;
@@ -451,49 +436,31 @@ body.browser-source.lower-thirds{
   color: #b46161;
 }
 
-label#alt-1-custom-times::after,
-label#alt-2-custom-times::after,
-label#alt-3-custom-times::after,
-label#alt-4-custom-times::after {
+label[id^="alt-"][id$="-custom-times"]::after {
   display: none;
 }
 
-label#alt-1-custom-times,
-label#alt-2-custom-times,
-label#alt-3-custom-times,
-label#alt-4-custom-times {
+label[id^="alt-"][id$="-custom-times"] {
   width: 15px;
   height: 15px;
   display: flex;
   margin: 1px!important;
 }
 
-#alt-1-custom-times + .hidable,
-#alt-2-custom-times + .hidable,
-#alt-3-custom-times + .hidable,
-#alt-4-custom-times + .hidable {
+[id^="alt-"][id$="-custom-times"] + .hidable {
   margin-top: 0px;
 }
 
-label#alt-1-custom-times i.fas,
-label#alt-2-custom-times i.fas,
-label#alt-3-custom-times i.fas,
-label#alt-4-custom-times i.fas {
+label[id^="alt-"][id$="-custom-times"] i.fas {
   font-size: 12px;
   font-weight: 100;
   margin: 0;
   color: #666666;
 }
-label#alt-1-custom-times.active > .icon-btn,
-label#alt-2-custom-times.active > .icon-btn,
-label#alt-3-custom-times.active > .icon-btn,
-label#alt-4-custom-times.active > .icon-btn {
+label[id^="alt-"][id$="-custom-times"].active > .icon-btn {
   background-color: var(--main-color);
 }
-label#alt-1-custom-times > .icon-btn.active,
-label#alt-2-custom-times > .icon-btn.active,
-label#alt-3-custom-times > .icon-btn.active,
-label#alt-4-custom-times > .icon-btn.active {
+label[id^="alt-"][id$="-custom-times"] > .icon-btn.active {
   background-color: var(--main-color);
 }
 
@@ -613,20 +580,16 @@ input:checked + .slider:before {
 }
 
 /***********************/
-input#alt-1-name, input#alt-1-info,
-input#alt-2-name, input#alt-2-info,
-input#alt-3-name, input#alt-3-info,
-input#alt-4-name, input#alt-4-info {
+input[id^="alt-"][id$="-info"],
+input[id^="alt-"][id$="-name"] {
     float: left;
     width: calc(100% - 111px);
     margin-right: 0px;
     border-radius: 2px 0 0 2px;
     border-right: 0;
 }
-#alt-1-name-appearance, #alt-1-info-appearance,
-#alt-2-name-appearance, #alt-2-info-appearance,
-#alt-3-name-appearance, #alt-3-info-appearance,
-#alt-4-name-appearance, #alt-4-info-appearance {
+[id^="alt-"][id$="-name-appearance"],
+[id^="alt-"][id$="-info-appearance"] {
     float: right;
     background-color: var(--obs-field-background);
     border-radius: 0 var(--element-radius) var(--element-radius) 0;
@@ -637,14 +600,8 @@ input#alt-4-name, input#alt-4-info {
     width: 111px;
 }
 
-#alt-1-name-appearance > .config-btn > .icon-btn > i.fas,
-#alt-1-info-appearance > .config-btn > .icon-btn > i.fas,
-#alt-2-name-appearance > .config-btn > .icon-btn > i.fas,
-#alt-2-info-appearance > .config-btn > .icon-btn > i.fas,
-#alt-3-name-appearance > .config-btn > .icon-btn > i.fas,
-#alt-3-info-appearance > .config-btn > .icon-btn > i.fas,
-#alt-4-name-appearance > .config-btn > .icon-btn > i.fas,
-#alt-4-info-appearance > .config-btn > .icon-btn > i.fas {
+[id^="alt-"][id$="-name-appearance"] > .config-btn > .icon-btn > i.fas,
+[id^="alt-"][id$="-info-appearance"] > .config-btn > .icon-btn > i.fas {
     font-size: 13px;
     margin: 5px;
 }
@@ -675,10 +632,7 @@ input#alt-4-name, input#alt-4-info {
     margin: 4px 0px 4px 0px;
     cursor: default;
 }
-#alt-1-style-color-1 + .tool-tittle,
-#alt-2-style-color-1 + .tool-tittle,
-#alt-3-style-color-1 + .tool-tittle,
-#alt-4-style-color-1 + .tool-tittle {
+[id^="alt-"][id$="-style-color-1"] + .tool-tittle {
     margin-left: 1px;
 }
 	
@@ -959,10 +913,7 @@ select {
   background-color: var(--obs-field-background);
   color: #d2d2d2;
 }
-select#alt-1-font,
-select#alt-2-font,
-select#alt-3-font,
-select#alt-4-font {
+select[id^="alt-"][id$="-font"] {
     width: 155px;
 }
 
@@ -1483,21 +1434,12 @@ i.alt-icon {
 .logo-container.hide {
   display: none;
 }
-#alt-1-logo-default,
-#alt-2-logo-default,
-#alt-3-logo-default,
-#alt-4-logo-default,
-#alt-1-logo-preview,
-#alt-2-logo-preview,
-#alt-3-logo-preview,
-#alt-4-logo-preview {
+[id^="alt-"][id$="-logo-default"],
+[id^="alt-"][id$="-logo-preview"] {
   max-height: 100%;
   max-width: 100%;
 }
-#alt-1-logo-default,
-#alt-2-logo-default,
-#alt-3-logo-default,
-#alt-4-logo-default {
+[id^="alt-"][id$="-logo-default"] {
   margin-left: 1px;
 }
 
@@ -1541,3 +1483,47 @@ input.locked + .icon-btn {
   background: var(--obs-tab-active-background);
   border-color: var(--obs-tab-active-border);
 }
+
+.logos-options .settings-inputs { flex-wrap: wrap; row-gap: 4px; }
+
+.sortees .drag-handle { width: calc(100% - 106px); display: flex; cursor: grab; }
+.sortees .drag-handle .renameable { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.alt-number-icon { width: auto; min-width: 15px; flex-shrink: 0; }
+.third-actions { display: flex; gap: 6px; margin-bottom: 16px; }
+#add-third, .remove-third {
+	color: var(--main-color);
+	background: transparent;
+	border: 0;
+	padding: 0;
+	cursor: pointer;
+}
+#add-third {
+	flex: 1;
+	height: 30px;
+	border: 1px dashed currentColor;
+	border-radius: 4px;
+	font: 20px/1 sans-serif;
+}
+#add-third:hover { background: rgba(128,128,128,.15); }
+.panel button.remove-third {
+	position: absolute;
+	top: 1px;
+	/* Match the 22px center-to-center spacing of the accordion and preview. */
+	right: 100%;
+	width: 16px;
+	height: 12px;
+	padding: 0;
+	margin: 0;
+	background: transparent;
+	display: grid;
+	place-items: center;
+}
+.remove-third .icon {
+	width: 12px;
+	height: 12px;
+	margin: 0;
+	background-color: var(--main-color);
+}
+.remove-third:is(:hover, :focus-visible) > .icon-btn { background-color: #808080; }
+.sortees:only-child .remove-third { display: none; }
+#remove-third-dialog { box-sizing: border-box; max-width: calc(100% - 16px); }
