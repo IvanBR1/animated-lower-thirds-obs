@@ -1,11 +1,61 @@
 <!doctype html>
 <html lang="es">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Animated Lower Thirds</title>
-<h1>Animated Lower Thirds</h1>
-<nav aria-label="Aplicación">
-  <a href="./panel/">Panel de control</a>
-  <a href="./visualizador/">Visualizador OBS</a>
-</nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animated Lower Thirds para OBS</title>
+  <style>
+    :root { color-scheme: dark; --accent: #e2c281; --muted: #b9c1cc; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh; margin: 0; display: grid; place-items: center;
+      padding: 16px; font: 15px/1.55 system-ui, sans-serif; color: #e9edf1;
+      background: radial-gradient(circle at top, #23374a, #111315 56%);
+    }
+    main {
+      width: min(100%, 680px); padding: clamp(18px, 5vw, 48px);
+      border: 1px solid #756344; border-radius: 16px; background: #161b21;
+    }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin: 4px 0 12px; font-family: Georgia, serif; font-size: clamp(25px, 5vw, 36px); }
+    h2 { margin: 0 0 8px; font-size: 1.1rem; }
+    p { margin: 0 0 10px; }
+    .version { color: var(--accent); font-size: .875rem; }
+    .summary, footer { color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+    a { color: var(--accent); }
+    nav a { padding: 7px 12px; border: 1px solid #756344; border-radius: 6px; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { background: #2b3540; }
+    section, footer { border-top: 1px solid #3b444e; padding-top: 16px; margin-top: 16px; }
+    ul { margin: 8px 0 0; padding-inline-start: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="version">Adaptación para OBS · v1.7.0</p>
+      <h1>Animated Lower Thirds</h1>
+      <p class="summary">Prepara y presenta rótulos animados desde un panel acoplable de OBS.</p>
+    </header>
+    <nav aria-label="Aplicación">
+      <a href="./panel/">Panel de control</a>
+      <a href="./visualizador/">Visualizador OBS</a>
+    </nav>
+    <section>
+      <h2>Proyecto original · NoeAL</h2>
+      <p>NoeAL (noeal-dac) creó Animated Lower Thirds: el panel acoplable, los rótulos animados, las casillas de memoria y los atajos para OBS.</p>
+      <p><a href="https://github.com/noeal-dac/Animated-Lower-Thirds">Código original</a> · <a href="https://youtu.be/tddMYWya7O0">Tutorial original</a> · <a href="https://paypal.me/noealdac">Apoyar al autor</a></p>
+    </section>
+    <section>
+      <h2>Adaptación y mejoras · Iván Bermúdez Regino</h2>
+      <ul>
+        <li>Servidor local con Node.js y selección automática de puerto.</li>
+        <li>Tema oscuro modificado.</li>
+        <li>Apartados que se pueden agregar, reordenar o eliminar, con diez casillas por apartado.</li>
+        <li>Respaldo copiable e importación de archivos JSON y TXT, con compatibilidad para respaldos anteriores.</li>
+      </ul>
+    </section>
+    <footer>Licencia MIT · Copyright © 2020 noeal-dac</footer>
+  </main>
+</body>
 </html>

@@ -1,6 +1,8 @@
 # Animated-Lower-Thirds
 Animated Lower Thirds with dockable Control Panel - OBS Tool
 
+Adaptación v1.7.0 por Iván Bermúdez Regino, a partir del [proyecto original de NoeAL](https://github.com/noeal-dac/Animated-Lower-Thirds). La página de inicio en `http://localhost:3013/` reúne los créditos, las mejoras y los enlaces para OBS.
+
 ## Description
 With this tool you can use a control panel to add and change your own lower thirds on the fly. Feel free to customize. Basic knowledge of HTML, Javascript and CSS is required.
 For communication between control panel and browser layer it use BroadcastChannel API.
