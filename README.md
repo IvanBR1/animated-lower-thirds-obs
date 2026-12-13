@@ -32,6 +32,12 @@ If you previously used local HTML files, export your settings from the old panel
 
 The original installation video is available at https://youtu.be/tddMYWya7O0.
 
+## Netlify
+
+Deploy this repository with its root as the base directory. The included
+`netlify.toml` publishes `public/` without a build command. For a manual
+upload, drop the `public` folder, not the repository root.
+
 ## Project structure
 
 - `public/panel/` and `public/visualizador/` contain the browser entry points.
