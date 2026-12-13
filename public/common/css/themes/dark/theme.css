@@ -21,6 +21,8 @@
   --obs-tab-active-background: #191c22;
   --obs-tab-active-border: none;
   --obs-tabs-separator: #333945;
+  --panel-primary: #4f8ff0;
+  --panel-primary-hover: #3978d7;
 
   --alt-preview-background: linear-gradient(135deg, rgba(31,30,31,1) 0%,
                                                     rgba(31,30,31,1) 8%,
@@ -43,4 +45,31 @@
                                                     rgba(29,28,29,1) 90%, 
                                                     rgba(29,28,29,1) 98%, 
                                                     rgba(31,30,31,1) 100%);
+}
+
+body.lower-thirds-panel {
+  background: radial-gradient(circle at 85% 10%, rgba(79,143,240,.10), transparent 28rem),
+              var(--obs-background);
+}
+
+.lower-thirds-panel #alt-main-config-content {
+  background-color: #191c22;
+}
+
+.lower-thirds-panel :is(.btn-ok, .btn-ok-reset, .btn-ok-export) {
+  background-color: var(--panel-primary);
+  color: #fff;
+}
+
+.lower-thirds-panel :is(.btn-ok, .btn-ok-reset, .btn-ok-export):hover {
+  background-color: var(--panel-primary-hover);
+}
+
+.lower-thirds-panel :is(.btn-settings, .btn-cancel) {
+  background-color: var(--obs-button-background);
+  color: var(--obs-button-color);
+}
+
+.lower-thirds-panel :is(.btn-settings, .btn-cancel):hover {
+  background-color: var(--obs-button-hover-background);
 }
